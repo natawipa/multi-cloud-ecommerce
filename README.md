@@ -13,15 +13,6 @@ The completed system demonstrates:
 - Consul peering between cloud environments
 - Cross-cluster service export/import for failover of `shippingservice`
 
-## Acknowledgements
-This project is based on publicly available learning materials and sample software from the following original authors:
-
-- TechWorld with Nana: [Consul Crash Course (YouTube)](https://www.youtube.com/watch?v=s3I1kKKfjtQ)
-- TechWorld with Nana project repository: [consul-crash-course](https://gitlab.com/twn-youtube/consul-crash-course)
-- Google Cloud Platform sample application: [microservices-demo](https://github.com/GoogleCloudPlatform/microservices-demo)
-
-All credit for the original tutorial flow, sample application idea, and supporting source materials belongs to the original authors.
-
 ## Architecture Overview
 The system is split across two Kubernetes clusters in two different cloud providers:
 
